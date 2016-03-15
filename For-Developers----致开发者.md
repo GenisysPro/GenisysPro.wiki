@@ -1,4 +1,4 @@
-Genisys added some special features,so if you want to only allow your plugin to be loaded by Genisys,you can write something like this<br />
+Genisys added some special features, so if you want to only allow your plugin to be loaded by Genisys,you can write something like this<br />
 Genisys加入了许多特有的功能，所以如果你只想让你的插件适用于Genisys，你可以在插件中添加下列代码。<br />
 ```PHP
 if(!$this->getServer()->getName()=="Genisys")
