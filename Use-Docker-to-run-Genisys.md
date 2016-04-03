@@ -38,3 +38,6 @@ To get the path of data:
 Then find for `"Mounts":` the `"Source"` property is the path of the server data.
 
 You are free to replace your favorite container name instead of "genisys-production".
+
+Here is an asciicast:  
+[![asciicast](https://asciinema.org/a/enq376cta6y2oemt7s12lulou.png)](https://asciinema.org/a/enq376cta6y2oemt7s12lulou)
