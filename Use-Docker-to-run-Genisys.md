@@ -19,7 +19,7 @@ You should also grab a phar and store somewhere:
 ```curl <URL> -o genisys.phar```
 
 The URL is something like
-```https://gitlab.com/itxtech/genisys/builds/<build ID>/artifacts/file/plugins/PocketMine-iTX/Genisys_<version>.phar```
+```https://gitlab.com/itxtech/genisys/builds/<build ID>/artifacts/file/Genisys_<version>.phar```
 
 You can get it from [GitLab CI](https://gitlab.com/itxtech/genisys/builds/).
 
