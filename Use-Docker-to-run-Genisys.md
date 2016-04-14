@@ -7,7 +7,12 @@ Here is the guide.
 If you are installing Docker on Linux, there is a official script that does all work for you.
 
 Run this command:  
-```curl -sSL https://get.docker.com/ | sh```
+`curl -sSL https://get.docker.com/ | sh`
+
+Don't forget to enable the service.  
+If your distro is using systemd:  
+`sudo systemctl enable docker`  
+And have a reboot.
 
 If you are on other operating system, consider looking at [official documentation](https://docs.docker.com/) or use an alternative way to install.
 
