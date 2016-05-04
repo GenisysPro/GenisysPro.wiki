@@ -1,10 +1,8 @@
-You can use Docker to run Genisys, as it is easy to manage.
-
-Here is the guide.
+Docker is an easy way to manage server by using containers.
 
 # Install and running guide
-## 1. Install docker
-If you are installing Docker on Linux, there is a official script that does all work for you.
+## 1. Install Docker
+If you are installing Docker on Linux, there is a official script which does all work for you.
 
 Run this command:  
 `curl -sSL https://get.docker.com/ | sh`
@@ -20,7 +18,7 @@ If you are on other operating system, consider looking at [official documentatio
 To pull the docker image:  
 ```docker pull itxtech/docker-env-genisys```
 
-You should also grab a phar and store somewhere:  
+To download the phar:  
 ```curl <URL> -o genisys.phar```
 
 The URL is something like
