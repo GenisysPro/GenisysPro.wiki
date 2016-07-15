@@ -9,7 +9,7 @@ If the installer does not work for you or you want to install manually, you can 
 ### Requirements:
 - Microsoft Visual C++ Redistributable 2015 ([download](https://www.microsoft.com/en-gb/download/details.aspx?id=48145))
 - Genisys custom-assembled PHP package for Windows ([download](https://itxtech.org/download/PHP%20for%20Genisys/))
-- Genisys PHAR package (download from [Jenkins](https://jenkins.mcper.cn/job/Genisys-master/) or [GitLab](https://gitlab.com/itxtech/genisys/pipelines))
+- Genisys PHAR package (download from [GitLab](https://gitlab.com/itxtech/genisys/pipelines))
 - start.cmd ([download](https://raw.githubusercontent.com/iTXTech/Genisys/master/start.cmd))
 
 ### Setup
