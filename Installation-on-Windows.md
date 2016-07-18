@@ -1,9 +1,3 @@
-## Automatic installation
-
-There is an automatic installer which you can use on Windows which will do this for you. You can download it from [here](https://github.com/iTXTech/Genisys-Installer/blob/master/setup.exe?raw=true).
-
-If the installer does not work for you or you want to install manually, you can follow the below guide.
-
 ## Manual installation
 
 ### Requirements:
