@@ -6,6 +6,10 @@ details
 -->
 Here are the answers to some of the most commonly asked questions about Genisys.
 
+<details><summary><b>OpenSSL-related crashes</b></summary>
+Since the update adding Xbox Live authentication, Genisys now REQUIRES the OpenSSL extension for PHP. Windows/Android users may download updated PHP packages from [here](https://itxtech.org/download/PHP%20for%20Genisys/). Linux/Mac users not using Docker will need to recompile PHP with the OpenSSL extension. ([Legacy Linux build scripts](https://github.com/iTXTech/php-build-scripts/tree/old))
+</details>
+<br>
 <details><summary><b>How to enable Xbox Live authentication?</b></summary>
 Genisys includes capability to enforce Xbox Live authentication. This is strongly recommended for public servers. Enforcing Xbox Live authentication allows getting rid of auth plugins, reduces hackers and allows more effective banning.
 <br><br>To enable this feature, simply set `online-mode` to `true` in `server.properties`, and restart your server.
