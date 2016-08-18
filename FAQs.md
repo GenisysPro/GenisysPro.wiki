@@ -7,7 +7,7 @@ details
 Here are the answers to some of the most commonly asked questions about Genisys.
 
 <details><summary><b>OpenSSL-related crashes</b></summary>
-Since the update adding Xbox Live authentication, Genisys now REQUIRES the OpenSSL extension for PHP. Windows/Android users may download updated PHP packages from [here](https://itxtech.org/download/PHP%20for%20Genisys/). Linux/Mac users not using Docker will need to recompile PHP with the OpenSSL extension. ([Legacy Linux build scripts](https://github.com/iTXTech/php-build-scripts/tree/old))
+Since the update adding Xbox Live authentication, Genisys now **requires** the OpenSSL extension for PHP. Windows/Android users may download updated PHP packages from [here](https://itxtech.org/download/PHP%20for%20Genisys/). Linux/Mac users not using Docker will need to recompile PHP with the latest script. ([Linux build scripts](https://github.com/iTXTech/php-build-scripts/blob/master/linux-build-install.sh))
 </details>
 <br>
 <details><summary><b>How to enable Xbox Live authentication?</b></summary>
