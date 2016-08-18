@@ -1,3 +1,6 @@
-Genisys Wiki is still under construction.
+## Welcome
+Welcome to the Genisys wiki. This wiki is still under construction. If you think there is something missing, please let us know so we can add it.
 
-The API documentation can be found [here](http://docs.mcper.cn/en-US/).
+
+## API documentation
+The API documentation can be found [here](https://itxtech.org/genisys/doc/). This documentation was last updated for Genisys API version 1.9.0. If the documentation here is outdated, you can generate your own using Doxygen.
