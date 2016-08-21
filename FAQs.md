@@ -26,5 +26,4 @@ Open Windows PowerShell and run the following command:
 <br>
 <details><summary><b>What happened to /ms, /makeplugin, and the other developer commands?</b></summary>
 These commands were considered unnecessary to be included in the server core. They have been moved to the [Genisys-DevTools](https://github.com/iTXTech/Genisys-DevTools) plugin. If you need these commands, please use this plugin instead.
-<br>more details
 </details>
