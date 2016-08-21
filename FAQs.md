@@ -23,3 +23,8 @@ Open Windows PowerShell and run the following command:
 <br>2. Open the `options.txt` in a text editor and find the option `dev_uselocalserver`. Set it to 1 and save the file.
 <br>3. Restart your game and attempt to connect to your server.
 </details>
+<br>
+<details><summary><b>What happened to /ms, /makeplugin, and the other developer commands?</b></summary>
+These commands were considered unnecessary to be included in the server core. They have been moved to the [Genisys-DevTools](https://github.com/iTXTech/Genisys-DevTools) plugin. If you need these commands, please use this plugin instead.
+<br>more details
+</details>
