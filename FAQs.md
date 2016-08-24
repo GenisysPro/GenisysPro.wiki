@@ -9,7 +9,7 @@ Here are the answers to some of the most commonly asked questions about Genisys.
 <details><summary><b>Since 0.15, my PC-generated maps cause client crashes. Why is this, and how can I fix it?</b></summary>
 This is because of a client bug in 0.15 resulting in blocks that would ordinarily be displayed as update! blocks causing crashes. #blamemojang
 <br><br><b>Ways to get around this problem</b>
-<br>- Some of our users have reported that [BlockLauncher](https://play.google.com/store/apps/details?id=net.zhuoweizhang.mcpelauncher) resolves this problem. However, we do not endorse the use of BlockLauncher on servers.
+<br>- Some of our users have reported that [BlockLauncher](https://play.google.com/store/apps/details?id=net.zhuoweizhang.mcpelauncher) resolves this problem (Android only). However, we do not endorse the use of BlockLauncher on servers.
 <br>- Alternatively, you can use a tool like [MCEdit](https://github.com/Khroki/MCEdit-Unified) or [pmimporter](https://github.com/Muirfield/pmimporter) to remove MCPE-unknown blocks from your world.
 <br>more details
 </details>
