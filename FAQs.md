@@ -31,6 +31,6 @@ Open Windows PowerShell and run the following command:
 <br>3. Restart your game and attempt to connect to your server.
 </details>
 <br>
-<details><summary><b>What happened to /ms, /makeplugin, and the other developer commands?</b></summary>
-These commands were considered unnecessary to be included in the server core. They have been moved to the [Genisys-DevTools](https://github.com/iTXTech/Genisys-DevTools) plugin. If you need these commands, please use this plugin instead.
+<details><summary><b>What happened to FolderPluginLoader, /ms, /makeplugin, and the other developer commands?</b></summary>
+These commands were considered unnecessary to be included in the server core. They have been moved to the [Genisys-DevTools](https://github.com/iTXTech/DevTools) plugin. If you need these commands, please use this plugin instead.
 </details>
