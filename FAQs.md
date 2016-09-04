@@ -33,6 +33,6 @@ Open Windows PowerShell and run the following command:
 <br>
 <details><summary><b>What happened to FolderPluginLoader, /ms, /makeplugin, and the other developer commands?</b></summary>
 These commands were considered unnecessary to be included in the server core. They have been moved to the [Genisys-DevTools](https://github.com/iTXTech/DevTools) plugin. If you need these commands, please use this plugin instead.
-
-If you only want FolderPluginLoader and not the whole DevTools package, a standalone PHAR for FolderPluginLoader is also provided in the DevTools release section.
+<br>
+<br>If you only want FolderPluginLoader and not the whole DevTools package, a standalone PHAR for FolderPluginLoader is also provided in the DevTools release section.
 </details>
