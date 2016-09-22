@@ -22,12 +22,7 @@
 * Base food system is based on **Katana**
 * Base weather system was written by **@Zzm317** and rewritten by **@PeratX**
 * **@FENGberd**'s encouragement
-* Our leaders are **@ishitatsuyuki** and **@jasonczc**
-
-### License
-Most of the code in this repository was written by the PocketMine team and is licensed under GPLv3.
-
-**NOTE:** Some AI is based on **proprietary code** from **@Zzm317**'s MyOwnWorld (used by permission of the author). Copying of such code is prohibited without the original author's approval.
+* Our leaders are **@ishitatsuyuki** and **@jasonczc*
 
 ### Official Development Documentation
 [Genisys Official Development Documentation Page](http://docs.mcper.cn/en-US/)
