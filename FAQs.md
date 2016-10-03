@@ -36,3 +36,7 @@ These commands were considered unnecessary to be included in the server core. Th
 <br>
 <br>If you only want FolderPluginLoader and not the whole DevTools package, a standalone PHAR for FolderPluginLoader is also provided in the DevTools release section.
 </details>
+<br>
+<details><summary><b>Why don't mobs have AI, and why don't mobs generate?</b></summary>
+The AI behind mobs and mob-spawning was removed due to severe bugs and licencing issues.
+</details>
