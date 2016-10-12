@@ -11,6 +11,8 @@ This is because of a client bug in 0.15 resulting in blocks that would ordinaril
 <br><br><b>Ways to get around this problem</b>
 <br>- Some of our users have reported that [BlockLauncher](https://play.google.com/store/apps/details?id=net.zhuoweizhang.mcpelauncher) resolves this problem (Android only). However, we do not endorse the use of BlockLauncher on servers.
 <br>- Alternatively, you can use a tool like [MCEdit](https://github.com/Khroki/MCEdit-Unified) or [pmimporter](https://github.com/Muirfield/pmimporter) to remove MCPE-unknown blocks from your world.
+<br>
+<br>**This bug has been fixed as of 0.15.90.8. Please wait for the official release of 0.16.0.**
 </details>
 <br>
 <details><summary><b>How to enable Xbox Live authentication?</b></summary>
