@@ -2,7 +2,7 @@
 
 ### Requirements:
 - Microsoft Visual C++ Redistributable 2015 ([download](https://www.microsoft.com/en-gb/download/details.aspx?id=48145))
-- Genisys custom-assembled PHP package for Windows ([download](https://itxtech.org/genisys/))
+- Genisys custom-assembled PHP package for Windows ([download](https://itxtech.org/genisys/get/))
 - Genisys PHAR package (download from [GitLab](https://gitlab.com/itxtech/genisys/pipelines))
 
 ### Setup
