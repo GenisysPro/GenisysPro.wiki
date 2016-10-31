@@ -18,7 +18,7 @@ This is because of a client bug in 0.15 resulting in blocks that would ordinaril
 <details><summary><b>How to enable Xbox Live authentication?</b></summary>
 Genisys includes capability to enforce Xbox Live authentication. This is strongly recommended for public servers. Enforcing Xbox Live authentication allows getting rid of auth plugins, reduces hackers and allows more effective banning.
 <br><br>To enable this feature, simply set `online-mode` to `true` in `server.properties`, and restart your server.
-<br><br><b>NOTE: This feature requires the OpenSSL extension for PHP. If you don't have the OpenSSL extension, update packages for Android and Windows can be found at our [website](https://itxtech.org/downloads/#PHP_For_Genisys). Linux/Mac users not using Docker will need to recompile PHP with the OpenSSL extension to use this feature.</b>
+<br><br><b>NOTE: This feature requires the OpenSSL extension for PHP. If you don't have the OpenSSL extension, update packages for Android and Windows can be found at our [website](https://itxtech.org/genisys/get/). Linux/Mac users not using Docker will need to recompile PHP with the OpenSSL extension to use this feature.</b>
 </details>
 <br>
 <details><summary><b>I cannot connect to servers hosted on the same computer with Windows 10 Edition Beta. How can I fix this?</b></summary>
