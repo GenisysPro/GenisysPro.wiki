@@ -22,7 +22,6 @@
 * Base food system is based on **Katana**
 * Base weather system was written by **@Zzm317** and rewritten by **@PeratX**
 * **@FENGberd**'s encouragement
-* Our leaders are **@ishitatsuyuki** and **@jasonczc*
 
 ### Official Development Documentation
 [Genisys Official Development Documentation Page](http://docs.mcper.cn/en-US/)
@@ -79,7 +78,6 @@ Port: 19132
 * 饥饿系统的相关代码基于 **Katana** 的代码编写；
 * 基本天气系统的相关代码由 **@Zzm317** 编写，由 **@PeratX** 重写；
 * 感谢 **@FENGberd** 的支持与鼓励；
-* 我们的项目负责人为 **@ishitatsuyuki** 及 **@jasonczc**。
 
 ### 开发者文档
 [点击这里进入开发者文档](http://docs.mcper.cn/zh-CN/)
