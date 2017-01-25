@@ -25,9 +25,9 @@ Open Windows PowerShell and run the following command:
 </details>
 <br>
 <details><summary><b>What happened to FolderPluginLoader, /ms, /makeplugin, and the other developer commands?</b></summary>
-These commands were considered unnecessary to be included in the server core. They have been moved to the [Genisys-DevTools](https://github.com/iTXTech/DevTools) plugin. If you need these commands, please use this plugin instead.
+These commands were considered unnecessary to be included in the server core. If you are a developer, please use the [PocketMine-DevTools](https://github.com/pmmp/PocketMine-DevTools) plugin instead.
 <br>
-<br>If you only want FolderPluginLoader and not the whole DevTools package, a standalone PHAR for FolderPluginLoader is also provided in the DevTools release section.
+<br>If you only want FolderPluginLoader and not the whole DevTools package, a standalone phar for FolderPluginLoader is also provided in the DevTools release section.
 </details>
 <br>
 <details><summary><b>Why don't mobs have AI, and why don't mobs generate?</b></summary>
