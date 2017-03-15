@@ -16,7 +16,7 @@ If you are on other operating system, consider looking at [official documentatio
 
 ## 2. Running the container
 To run a container with interactive command interface:  
-```docker run -it --name genisys-production -p 19132:19132/udp quay.io/itxtech/genisys```
+```docker run -it --name genisys-production -p 19132:19132/udp quay.io/itxtech/genisys:master```
 
 To attach to a stopped container:  
 ```docker start -ai genisys-production```
