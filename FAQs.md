@@ -24,11 +24,6 @@ Open Windows PowerShell and run the following command:
 <br>3. Restart your game and attempt to connect to your server.
 </details>
 <br>
-<details><summary><b>What happened to FolderPluginLoader, /ms, /makeplugin, and the other developer commands?</b></summary>
-These commands were considered unnecessary to be included in the server core. If you are a developer, please use the [PocketMine-DevTools](https://github.com/pmmp/PocketMine-DevTools) plugin instead.
-<br>
-<br>If you only want FolderPluginLoader and not the whole DevTools package, a standalone phar for FolderPluginLoader is also provided in the DevTools release section.
-</details>
 <br>
 <details><summary><b>Why don't mobs have AI, and why don't mobs generate?</b></summary>
 The AI behind mobs and mob-spawning was removed due to severe bugs and licencing issues.
