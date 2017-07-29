@@ -1,7 +1,5 @@
-## Instructions
-
 ### Requirements
-- [PHP binary for GNU/Linux](https://github.com/GenisysPro/GenisysPro/files/1184874/PHP-7.0.21-Linux-x86_64.tar.gz))
+- [PHP binary for GNU/Linux](https://github.com/GenisysPro/GenisysPro/files/1184874/PHP-7.0.21-Linux-x86_64.tar.gz)
 - [GenisysPro PHAR file](https://genisyspro.github.io/GenisysPro/GenisysPro.phar)
 - [Start script for GNU/Linux](https://raw.githubusercontent.com/GenisysPro/GenisysPro/master/start.sh)
 - [OpenSSL extension for your GNU/Linux OS](#openssl-extension) *(Optional, download if you want to use Xbox Live authentication or global resource pack)*
