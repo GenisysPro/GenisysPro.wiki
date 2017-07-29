@@ -17,7 +17,7 @@ GenisysPro provides two different start scripts for Windows: `start.ps1` and `st
 
 [`start.cmd`](https://raw.githubusercontent.com/GenisysPro/GenisysPro/master/start.cmd) is a Windows Command Script. It does not support loop, but it works normally on all Windows versions without flooding the console.
 
-You may choose to download both scripts. They will not interfere each other.
+You may choose to download both scripts. They will not interfere with each other.
 
 ### Setup
 1. Install Microsoft Visual C++ Redistributable 2015. If you're unsure which download to choose, take the x86 package. If you have installed it on your computer, you can skip this step.
