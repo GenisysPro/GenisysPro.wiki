@@ -36,6 +36,6 @@ When you have finished the steps above, you should have a folder with the follow
     - `lib/php/extensions/no-debug-zts-20151012/openssl.so` *(if you want to use OpenSSL extension)*
     - Other files and folders
 - `GenisysPro.phar`
-- `start.sh` (executable)
+- `start.sh` (with execute permission)
 
 Now, your server should be ready to run.
