@@ -23,7 +23,7 @@ We provide compiled `openssl.so` for some GNU/Linux operating systems. If your O
     **Do not use `~` for `/home`, or PHP binary will not recognize the path!**
   - If you want to use OpenSSL extension, add the following line to `php.ini`:
     ```
-    extension=<absolute path to your openssl.so>
+    extension=<full path to your openssl.so>
     ```
 5. Copy the GenisysPro PHAR file into the folder you created in step 1.
 6. Copy the start script into the folder you created in step 1.
