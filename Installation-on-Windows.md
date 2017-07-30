@@ -8,7 +8,7 @@
 - [Microsoft Visual C++ Redistributable 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
 - [PHP binary for Windows](https://github.com/GenisysPro/GenisysPro/files/1184876/PHP-7.0.21-WinNT-x64.zip)
 - [GenisysPro PHAR file](https://genisyspro.github.io/GenisysPro/GenisysPro.phar)
-- Start script for Windows: [`start.cmd`](https://raw.githubusercontent.com/GenisysPro/GenisysPro/master/start.cmd) and/or [`start.ps1`](https://raw.githubusercontent.com/GenisysPro/GenisysPro/master/start.ps1) (click [here](#choose-a-suitable-start-script) for more information)
+- Start script for Windows: [`start.cmd`](https://raw.githubusercontent.com/GenisysPro/GenisysPro/master/start.cmd) and/or [`start.ps1`](https://raw.githubusercontent.com/GenisysPro/GenisysPro/master/start.ps1) (click [here](https://github.com/GenisysPro/GenisysPro/wiki/Best-Practice-of-Running-GenisysPro-on-Windows#choose-a-suitable-start-script) for more information)
 
 ### Setup
 1. Install Microsoft Visual C++ Redistributable 2015. If you're unsure which download to choose, take the x86 package. If you have installed it on your computer, you can skip this step.
