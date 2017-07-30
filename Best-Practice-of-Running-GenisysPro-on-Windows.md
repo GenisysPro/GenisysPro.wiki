@@ -11,4 +11,4 @@ You may choose to download both scripts. They will not interfere with each other
 ### With loop (server restarts after being stopped)
 Run `.\start.ps1 -Loop` in Windows PowerShell console from the folder you store your GenisysPro files.
 ### Without loop (server quits after being stopped)
-Right-click on `start.ps1` in File Explorer, then select `Run with PowerShell`, or run `.\start.ps1 -Loop` in Windows PowerShell console from the folder you store your GenisysPro files.
+Right-click on `start.ps1` in File Explorer, then select `Run with PowerShell`, or run `.\start.ps1` in Windows PowerShell console from the folder you store your GenisysPro files.
