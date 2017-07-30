@@ -9,4 +9,7 @@
 <a href="https://github.com/GenisysPro/GenisysPro/wiki/Best-Practice-of-Running-GenisysPro-on-Windows">On Windows</a>
 </details></p>
 
+
+<a href="https://github.com/GenisysPro/GenisysPro/wiki/Updating-GenisysPro">Updating</a>
+
 <a href="https://github.com/GenisysPro/GenisysPro/wiki/FAQs">FAQs</a>
