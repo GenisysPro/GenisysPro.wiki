@@ -13,3 +13,7 @@
 <a href="https://github.com/GenisysPro/GenisysPro/wiki/Updating-GenisysPro">Updating GenisysPro</a>
 
 <a href="https://github.com/GenisysPro/GenisysPro/wiki/FAQs">FAQs</a>
+
+<p><details><summary>Developer Documents</summary>  
+<a href="https://github.com/GenisysPro/GenisysPro/wiki/Protocol-Versions">Protocol Versions</a>
+</details></p>
