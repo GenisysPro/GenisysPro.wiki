@@ -10,6 +10,6 @@
 </details></p>
 
 
-<a href="https://github.com/GenisysPro/GenisysPro/wiki/Updating-GenisysPro">Updating</a>
+<a href="https://github.com/GenisysPro/GenisysPro/wiki/Updating-GenisysPro">Updating GenisysPro</a>
 
 <a href="https://github.com/GenisysPro/GenisysPro/wiki/FAQs">FAQs</a>
