@@ -14,7 +14,8 @@ We provide compiled `openssl.so` for some GNU/Linux operating systems. If your O
 2. Extract the GenisysPro PHP binary package into the folder you created in step 1.
 3. If you want to use OpenSSL extension, copy `openssl.so` to `./bin/php7/lib/php/extensions/no-debug-zts-20151012` in the folder you created in step 1.
 4. Edit `./bin/php7/bin/php.ini` in the folder you created in step 1:
-  - Change `date.timezone=UTC` (line 1) to your time zone *(Optional, but recommended)*
+  - Change `date.timezone=UTC` (line 1) to your timezone. *(Optional, but recommended)*  
+    For a list of supported timezone options in PHP, click [here](http://php.net/manual/en/timezones.php).
   - Complete the full path to `opcache.so` in `zend_extension=bin/php7/lib/php/extensions/no-debug-zts-20151012/opcache.so` (line 7). Make sure the path is absolute, not relative.  
     For example, if the folder you created in step 1 is `/home/genisyspro/GenisysPro`, change it to
     ```
