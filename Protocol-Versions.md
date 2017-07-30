@@ -9,5 +9,5 @@ Protocol versions since Minecraft PE/Windows 10 v1.0.0
 | v1.0.5 | 105 |
 | v1.0.4.1 | 102 |
 | v1.0.3 - v1.0.4.0 | 101 |
-| v1.0.0 - v1.2.0 | 100 |
+| v1.0.0 - v1.0.2 | 100 |
 
