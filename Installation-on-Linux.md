@@ -34,7 +34,7 @@ When you have finished the steps above, you should have a folder with the follow
 - `bin` folder
   * `php7` folder
     - `bin/php.ini` edited as the instructions in step 4
-    - `lib/php/extensions/no-debug-zts-20151012/openssl.so` *(if you want to use OpenSSL extension)*
+    - `lib/php/extensions/no-debug-zts-20151012/openssl.so` *(If you want to use OpenSSL extension)*
     - Other files and folders
 - `GenisysPro.phar`
 - `start.sh` (with execute permission)
