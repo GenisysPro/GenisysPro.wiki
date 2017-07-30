@@ -16,4 +16,5 @@
 
 <p><details><summary>Developer Documents</summary>  
 <a href="https://github.com/GenisysPro/GenisysPro/wiki/Protocol-Versions">Protocol Versions</a>
+<a href="https://github.com/GenisysPro/GenisysPro/wiki/API-Documentation">API Documentation</a>
 </details></p>
