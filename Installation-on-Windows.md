@@ -11,8 +11,8 @@
 - Start script for Windows: [`start.cmd`](https://raw.githubusercontent.com/GenisysPro/GenisysPro/master/start.cmd) and/or [`start.ps1`](https://raw.githubusercontent.com/GenisysPro/GenisysPro/master/start.ps1) (click [here](https://github.com/GenisysPro/GenisysPro/wiki/Best-Practice-of-Running-GenisysPro-on-Windows#choose-a-suitable-start-script) for more information)
 
 ### Setup
-1. Install Microsoft Visual C++ Redistributable 2015. If you're unsure which download to choose, take the x86 package. If you have installed it on your computer, you can skip this step.
-2. Make a new folder somewhere on your computer. This will be where you'll set your server up.
+1. Install Microsoft Visual C++ Redistributable 2015. If you're unsure which download to choose, take the x86 package. If you have installed it on your machine, you can skip this step.
+2. Make a new folder somewhere on your machine. This will be where you'll set your server up.
 3. Extract the GenisysPro PHP binary package into the folder you created in step 2.
 4. Copy the GenisysPro PHAR file into the folder you created in step 2.
 5. Copy the start script you choose into the folder you created in step 2.
