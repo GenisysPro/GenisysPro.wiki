@@ -10,7 +10,7 @@ We provide compiled `openssl.so` for some GNU/Linux operating systems. If your O
 - [Compiled `openssl.so` for Ubuntu](https://github.com/GenisysPro/GenisysPro/files/1184873/OpenSSL-Ubuntu.tar.gz) (tested on Ubuntu 16.04.2 LTS "Xenial" amd64)
 
 ### Setup
-1. Make a new folder somewhere on your computer. This will be where you'll set your server up.
+1. Make a new folder somewhere on your machine. This will be where you'll set your server up.
 2. Extract the GenisysPro PHP binary package into the folder you created in step 1.
 3. If you want to use OpenSSL extension, copy `openssl.so` to `./bin/php7/lib/php/extensions/no-debug-zts-20151012` in the folder you created in step 1.
 4. Edit `./bin/php7/bin/php.ini` in the folder you created in step 1:
