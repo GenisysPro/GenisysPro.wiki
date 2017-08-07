@@ -2,7 +2,7 @@ Protocol versions since Minecraft PE/Windows 10 v1.0.0
 
 | Version | Protocol |
 | :---: | :---: |
-| v1.2.0 | 120 |
+| v1.2.0.2 - v1.2.0.7 | 120 |
 | v1.0.0.55 - v1.1.4 | 113 |
 | v1.1.0.9 | 110 |
 | v1.0.7 - v1.0.9 | 107 |
